@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio</title>
+  <style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+
+  body { 
+    line-height: 1.6; 
+    background: #cab069; /* beige */
+    color: #4e4031; /* brown */
+    scroll-behavior: smooth;
+  }
+
+  header { 
+    background: #634e34; 
+    color: #fff; 
+    padding: 25px 0; 
+    text-align: center; 
+  }
+
+  h1{
+    font-family: 'Times New Roman', Times, serif;
+    color: #f5e2d2;
+    font-size: xx-large;
+  }
+
+  h2 {
+    font-family:'Times New Roman', Times, serif ;
+  }
+  nav a { 
+    color: #f5f1e6; 
+    margin: 0 12px; 
+    text-decoration: none; 
+    transition: 0.3s;
+  }
+
+  nav a:hover {
+    color: #d6c2a1;
+  }
+
+  section { 
+    padding: 40px; 
+    max-width: 1000px; 
+    margin: auto; 
+  }
+
+  .card { 
+    background: #fffaf3; 
+    padding: 20px; 
+    margin: 20px 0; 
+    border-radius: 12px; 
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+  }
+
+  .card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.15);
+  }
+
+  .projects { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); 
+    gap: 20px; 
+  }
+
+  footer { 
+    text-align: center; 
+    padding: 20px; 
+    background: #6b4f3b; 
+    color: #fff; 
+  }
+
+  button { 
+    padding: 10px 15px; 
+    border: none; 
+    background: #6b4f3b; 
+    color: #fff; 
+    cursor: pointer; 
+    border-radius: 6px;
+    transition: 0.3s;
+  }
+
+  button:hover {
+    background: #8a6a50;
+    transform: scale(1.05);
+  }
+
+  h1, h2, h3 {
+    margin-bottom: 10px;
+  }
+
+  p {
+    opacity: 0.9;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>MARIELLA PANUCULAN</h1>
+  <p>Web Developer | Designer</p>
+  <nav>
+    <a href="#about">ABOUT</a>
+    <a href="#projects">PROJECTS</a>
+    <a href="#contact">CONTACT</a>
+  </nav>
+</header>
+
+<section id="about">
+  <div class="card">
+    <h2>ABOUT ME</h2>
+    <p>
+      I am a passionate developer with experience in web development, database management,
+      and UI/UX design. I enjoy building efficient and user-friendly systems.
+    </p>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>PROJECTS</h2>
+  <div class="projects">
+    <div class="card">
+      <h3>SRS Document Management System 1</h3>
+      <p>A web-based platform that streamlines the submission, tracking, and approval of student research documents.</p>
+    </div>
+    <div class="card">
+      <h3>Research Progress Tracker</h3>
+      <p>A system that helps students and advisers monitor research progress in real time.</p>
+    </div>
+    <div class="card">
+      <h3>Student Information System</h3>
+      <p>A system for managing student records and academic data.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="card">
+    <h2>CONTACT</h2>
+    <p>Email: panuculanmariella@gmail.com</p>
+    <button onclick="showMessage()"> HI!</button>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Panuculan. All rights reserved.</p>
+</footer>
+
+<script>
+  function showMessage() {
+    alert("Thanks for visiting my portfolio!");
+  }
+</script>
+
+</body>
+</html>
